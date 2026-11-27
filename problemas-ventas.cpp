@@ -41,7 +41,6 @@ bool leerSiguienteVenta(istream &f, Venta &venta) {
     return !f.eof();
 }
 
-
 /*
  * Pre:  Existe un fichero de ventas con el nombre «nombreFichero» accesible
  *       para su lectura y que cumple con la sintaxis de la regla
@@ -77,7 +76,6 @@ double totalFactura(const string nombreFichero,
     }
 }
 
-
 /*
  * Pre:  El flujo «f» está asociado con un fichero de texto.
  * Post: Escribe una línea en el flujo «f» con los campos del parámetro
@@ -89,7 +87,6 @@ void escribirVenta(ostream &f, const Venta venta) {
     f << venta.producto << ' ' << venta.cliente << ' ' << venta.cantidad << ' '
       << venta.precioUnitario << endl;
 }
-
 
 /*
  * Pre:  Existe un fichero de ventas con el nombre «nombreFicheroOriginal»
@@ -128,7 +125,6 @@ void eliminarErroneos(const string nombreFicheroOriginal,
     }
 }
 
-
 /*
  * Pre:  numClientes <= MAX_CLIENTES
  * Post: Devuelve «true» si y solo si «cliente» está en las primeras
@@ -147,7 +143,6 @@ bool esta(const unsigned cliente, const unsigned vectorClientes[],
 
     return encontrado;
 }
-
 
 /*
  * Pre:  Existe un fichero de ventas con el nombre «nombreFichero» accesible
@@ -192,7 +187,6 @@ int numClientesDistintos(const string nombreFichero) {
     }
 }
 
-
 /*
  * Pre:  Existe un fichero de ventas con el nombre «nombreFichero» accesible
  *       para su lectura y que cumple con la sintaxis de la regla
@@ -223,7 +217,6 @@ void leerVentas(const string nombreFichero,
         lecturaOk = false;
     }
 }
-
 
 /* Pre:  ---
  * Post: Crea un fichero llamado «nombreFichero» y almacena la información de
